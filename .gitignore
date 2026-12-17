@@ -2,11 +2,14 @@
 # Python cache
 __pycache__/
 *.py[cod]
+*$py.class
 
 # Virtual environments
 venv/
 venv314/
 .venv/
+env/
+ENV/
 
 # Environment variables and secrets
 .env
@@ -14,10 +17,20 @@ venv314/
 !.env.example
 .streamlit/secrets.toml
 
+# Python build files
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
 # IDE and system files
 .vscode/
+.idea/
 .DS_Store
 Thumbs.db
 
-# Logs
+# Logs and temporary files
 *.log
+tempCodeRunnerFile.py
